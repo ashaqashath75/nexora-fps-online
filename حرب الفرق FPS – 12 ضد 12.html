@@ -83,7 +83,8 @@ function los(a,b){for(let i=1;i<12;i++){const px=a.x+(b.x-a.x)*i/12,py=a.y+(b.y-
 const ents=[],bul=[],tur=[],fx=[],feed=[],sc=[0,0],K={},ck=Array(9).fill(0),kits=[];let started=false,msT,flash=0,pitch=0,kick=0,mdown=0,zoom=0;
 function mk(t,me){return{t,me,k:0,dd:0,alive:1,rt:0,jit:0,ja:0,st:0,px:0,py:0,tc:0,cd:0,x:0,y:0,a:0,hp:1,nc:(Math.random()*9)|0,c:C[0],w:0,sd:1,err:0,td:999,sees:0}}
 function spawn(e){e.c=C[e.nc];e.hp=rdy?mxh(e):e.c.hp;e.alive=1;e.w=0;e.dis=0;e.cl=0;e.en=100;e.bn=e.sl=e.inv=e.uc=0;e.am=null;e.rl=0;e.bd=e.nf=e.oc=0;e.wc=null;e.z=e.vz=e.jc=0;e.rg=e.bf=e.bt=e.bs=0;e.mp=e.cr=e.dsh=e.ap=0;e.cm=100;e.chg=e.mcm=e.dk=e.hds=0;e.fz=e.bfl=e.eat=e.spn=0;e.rv=e.ps=e.tpm=0;e.qf=e.vc=e.rt=0;e.rs=null;e.x=(e.t?WX-110:110)+R(-50,50);e.y=R(250,WY-250);e.a=e.t?Math.PI:0;e.cd=0}
-ents.push(mk(0,1));for(let i=0;i<11;i++)ents.push(mk(0));for(let i=0;i<12;i++)ents.push(mk(1));
+ents.push(mk(0,1));
+const me=ents[0];
 ents[0].nc=1;ents.forEach(spawn);const me=ents[0];
 function say(t,ms=1500){const m=$('ms');m.textContent=t;clearTimeout(msT);msT=setTimeout(()=>m.textContent='',ms)}
 const tag=e=>'<span style="color:'+(e.t?'#ff7b7b':'#7bbcff')+'">'+(e.me?'أنت':e.c.ar)+'</span>';
