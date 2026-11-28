@@ -59,8 +59,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%}
   <p>WASD للحركة، الفأرة للتصويب والضغط للإطلاق، 1 و2 و3 لتبديل السلاح أو عجلة الفأرة، الزر الأيمن للتصويب بالمنظار (القنّاص) أو تفجير اللاصقات (المفجّر)، Q برج حارس وE موزّع صحة (المهندس)، F تنكّر (الجاسوس)، اضغط بالزر الأيسر على حليف وأنت تحمل Medi Gun لتشفيه. كل 5 قتلات بنفس الصف تفتح له سلاحاً جديداً (★). C لقائمة الصفوف. إن لم تعمل الفأرة فالأسهم للنظر.</p>
   <button id="go">ابدأ المعركة</button>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script>
+<script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script><script>
 const $=i=>document.getElementById(i),U=20,WX=2400,WY=1500,R=(a,b)=>a+Math.random()*(b-a),cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 const ad=(a,b)=>Math.atan2(Math.sin(a-b),Math.cos(a-b));
 const M=(nm,d,r,x)=>Object.assign({nm,m:40,d,r},x),G=(nm,pl,d,r,v,l,s,x)=>Object.assign({nm,pl,d,r,v,l,s},x);
